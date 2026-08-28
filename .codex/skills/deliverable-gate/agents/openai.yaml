@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deliverable Gate"
+  short_description: "Evaluate the result scorecard before the next issue-* step"
+  default_prompt: "Use $deliverable-gate to evaluate G3/G5/G6/G7 and stop if the current stage is blocked."
